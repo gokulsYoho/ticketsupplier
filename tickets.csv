@@ -1,0 +1,325 @@
+text,category,priority,text_clean
+I was charged twice for my monthly subscription on invoice #1001,Billing,High,i was charged twice for my monthly subscription on invoice #1001
+Unauthorized duplicate payment deducted from my credit card today,Billing,High,unauthorized duplicate payment deducted from my credit card today
+Urgent billing error my card was billed twice for order #1003,Billing,High,urgent billing error my card was billed twice for order #1003
+Double charge appeared on my bank statement please refund immediately,Billing,High,double charge appeared on my bank statement please refund immediately
+Payment failed yet money was debited from my account for plan #1005,Billing,High,payment failed yet money was debited from my account for plan #1005
+Where can I download my GST tax invoice for last month #1006,Billing,Low,where can i download my gst tax invoice for last month #1006
+Need to update my company billing address on future receipts,Billing,Low,need to update my company billing address on future receipts
+Can you send a copy of my annual subscription receipt #1008,Billing,Low,can you send a copy of my annual subscription receipt #1008
+How do I switch from monthly to yearly billing cycle,Billing,Low,how do i switch from monthly to yearly billing cycle
+Requesting itemized invoice PDF for accounting records #1010,Billing,Low,requesting itemized invoice pdf for accounting records #1010
+Production API is returning 500 internal server error since morning,Technical,High,production api is returning 500 internal server error since morning
+App crashes immediately on login blocking our entire team #1012,Technical,High,app crashes immediately on login blocking our entire team #1012
+Database sync is completely down and webhooks are failing,Technical,High,database sync is completely down and webhooks are failing
+Critical outage dashboard fails to load with timeout error #1014,Technical,High,critical outage dashboard fails to load with timeout error #1014
+Authentication token endpoint broken unable to access workspace,Technical,High,authentication token endpoint broken unable to access workspace
+Export to CSV button spins forever on large reports #1016,Technical,Medium,export to csv button spins forever on large reports #1016
+Mobile notifications are delayed by thirty minutes on Android,Technical,Medium,mobile notifications are delayed by thirty minutes on android
+Search filter returns incomplete results when sorting by date #1018,Technical,Medium,search filter returns incomplete results when sorting by date #1018
+File upload fails intermittently for PDFs larger than 5MB,Technical,Medium,file upload fails intermittently for pdfs larger than 5mb
+Dark mode UI overlaps text on the settings screen #1020,Technical,Medium,dark mode ui overlaps text on the settings screen #1020
+My account was locked after password reset and I cannot sign in,Account,High,my account was locked after password reset and i cannot sign in
+Suspicious login alert from unknown location please secure account #1022,Account,High,suspicious login alert from unknown location please secure account #1022
+Two factor authentication code is not arriving on my phone,Account,High,two factor authentication code is not arriving on my phone
+Admin access accidentally removed cannot manage workspace users #1024,Account,High,admin access accidentally removed cannot manage workspace users #1024
+Locked out of primary account before client demo need urgent unlock,Account,High,locked out of primary account before client demo need urgent unlock
+How do I change my profile display name and avatar #1026,Account,Low,how do i change my profile display name and avatar #1026
+Would like to add a secondary recovery email to my profile,Account,Low,would like to add a secondary recovery email to my profile
+Please help me update my notification preferences #1028,Account,Low,please help me update my notification preferences #1028
+Where do I view my active login sessions in settings,Account,Low,where do i view my active login sessions in settings
+Can I transfer workspace ownership to another team member #1030,Account,Low,can i transfer workspace ownership to another team member #1030
+Tracking status has not updated for four days on package #1031,Shipping,Medium,tracking status has not updated for four days on package #1031
+Delivery address needs to be updated before courier dispatch,Shipping,Medium,delivery address needs to be updated before courier dispatch
+Package arrived with damaged outer box checking contents #1033,Shipping,Medium,package arrived with damaged outer box checking contents #1033
+Estimated delivery date passed and shipment is still in transit,Shipping,Medium,estimated delivery date passed and shipment is still in transit
+Courier left parcel at wrong gate please confirm delivery #1035,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1035
+Please add dark theme support for the analytics dashboard #1036,Feature Request,Low,please add dark theme support for the analytics dashboard #1036
+Would love keyboard shortcuts for faster ticket triage,Feature Request,Low,would love keyboard shortcuts for faster ticket triage
+Can you add Slack integration for weekly summary reports #1038,Feature Request,Low,can you add slack integration for weekly summary reports #1038
+Suggestion allow custom tags when filtering customer feedback,Feature Request,Low,suggestion allow custom tags when filtering customer feedback
+Requesting bulk export option for archived tickets #1040,Feature Request,Low,requesting bulk export option for archived tickets #1040
+I was charged twice for my monthly subscription on invoice #1041,Billing,High,i was charged twice for my monthly subscription on invoice #1041
+Urgent billing error my card was billed twice for order #1043,Billing,High,urgent billing error my card was billed twice for order #1043
+Payment failed yet money was debited from my account for plan #1045,Billing,High,payment failed yet money was debited from my account for plan #1045
+Where can I download my GST tax invoice for last month #1046,Billing,Low,where can i download my gst tax invoice for last month #1046
+Can you send a copy of my annual subscription receipt #1048,Billing,Low,can you send a copy of my annual subscription receipt #1048
+Requesting itemized invoice PDF for accounting records #1050,Billing,Low,requesting itemized invoice pdf for accounting records #1050
+App crashes immediately on login blocking our entire team #1052,Technical,High,app crashes immediately on login blocking our entire team #1052
+Critical outage dashboard fails to load with timeout error #1054,Technical,High,critical outage dashboard fails to load with timeout error #1054
+Export to CSV button spins forever on large reports #1056,Technical,Medium,export to csv button spins forever on large reports #1056
+Search filter returns incomplete results when sorting by date #1058,Technical,Medium,search filter returns incomplete results when sorting by date #1058
+Dark mode UI overlaps text on the settings screen #1060,Technical,Medium,dark mode ui overlaps text on the settings screen #1060
+Suspicious login alert from unknown location please secure account #1062,Account,High,suspicious login alert from unknown location please secure account #1062
+Admin access accidentally removed cannot manage workspace users #1064,Account,High,admin access accidentally removed cannot manage workspace users #1064
+How do I change my profile display name and avatar #1066,Account,Low,how do i change my profile display name and avatar #1066
+Please help me update my notification preferences #1068,Account,Low,please help me update my notification preferences #1068
+Can I transfer workspace ownership to another team member #1070,Account,Low,can i transfer workspace ownership to another team member #1070
+Tracking status has not updated for four days on package #1071,Shipping,Medium,tracking status has not updated for four days on package #1071
+Package arrived with damaged outer box checking contents #1073,Shipping,Medium,package arrived with damaged outer box checking contents #1073
+Courier left parcel at wrong gate please confirm delivery #1075,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1075
+Please add dark theme support for the analytics dashboard #1076,Feature Request,Low,please add dark theme support for the analytics dashboard #1076
+Can you add Slack integration for weekly summary reports #1078,Feature Request,Low,can you add slack integration for weekly summary reports #1078
+Requesting bulk export option for archived tickets #1080,Feature Request,Low,requesting bulk export option for archived tickets #1080
+I was charged twice for my monthly subscription on invoice #1081,Billing,High,i was charged twice for my monthly subscription on invoice #1081
+Urgent billing error my card was billed twice for order #1083,Billing,High,urgent billing error my card was billed twice for order #1083
+Payment failed yet money was debited from my account for plan #1085,Billing,High,payment failed yet money was debited from my account for plan #1085
+Where can I download my GST tax invoice for last month #1086,Billing,Low,where can i download my gst tax invoice for last month #1086
+Can you send a copy of my annual subscription receipt #1088,Billing,Low,can you send a copy of my annual subscription receipt #1088
+Requesting itemized invoice PDF for accounting records #1090,Billing,Low,requesting itemized invoice pdf for accounting records #1090
+App crashes immediately on login blocking our entire team #1092,Technical,High,app crashes immediately on login blocking our entire team #1092
+Critical outage dashboard fails to load with timeout error #1094,Technical,High,critical outage dashboard fails to load with timeout error #1094
+Export to CSV button spins forever on large reports #1096,Technical,Medium,export to csv button spins forever on large reports #1096
+Search filter returns incomplete results when sorting by date #1098,Technical,Medium,search filter returns incomplete results when sorting by date #1098
+Dark mode UI overlaps text on the settings screen #1100,Technical,Medium,dark mode ui overlaps text on the settings screen #1100
+Suspicious login alert from unknown location please secure account #1102,Account,High,suspicious login alert from unknown location please secure account #1102
+Admin access accidentally removed cannot manage workspace users #1104,Account,High,admin access accidentally removed cannot manage workspace users #1104
+How do I change my profile display name and avatar #1106,Account,Low,how do i change my profile display name and avatar #1106
+Please help me update my notification preferences #1108,Account,Low,please help me update my notification preferences #1108
+Can I transfer workspace ownership to another team member #1110,Account,Low,can i transfer workspace ownership to another team member #1110
+Tracking status has not updated for four days on package #1111,Shipping,Medium,tracking status has not updated for four days on package #1111
+Package arrived with damaged outer box checking contents #1113,Shipping,Medium,package arrived with damaged outer box checking contents #1113
+Courier left parcel at wrong gate please confirm delivery #1115,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1115
+Please add dark theme support for the analytics dashboard #1116,Feature Request,Low,please add dark theme support for the analytics dashboard #1116
+Can you add Slack integration for weekly summary reports #1118,Feature Request,Low,can you add slack integration for weekly summary reports #1118
+Requesting bulk export option for archived tickets #1120,Feature Request,Low,requesting bulk export option for archived tickets #1120
+I was charged twice for my monthly subscription on invoice #1121,Billing,High,i was charged twice for my monthly subscription on invoice #1121
+Urgent billing error my card was billed twice for order #1123,Billing,High,urgent billing error my card was billed twice for order #1123
+Payment failed yet money was debited from my account for plan #1125,Billing,High,payment failed yet money was debited from my account for plan #1125
+Where can I download my GST tax invoice for last month #1126,Billing,Low,where can i download my gst tax invoice for last month #1126
+Can you send a copy of my annual subscription receipt #1128,Billing,Low,can you send a copy of my annual subscription receipt #1128
+Requesting itemized invoice PDF for accounting records #1130,Billing,Low,requesting itemized invoice pdf for accounting records #1130
+App crashes immediately on login blocking our entire team #1132,Technical,High,app crashes immediately on login blocking our entire team #1132
+Critical outage dashboard fails to load with timeout error #1134,Technical,High,critical outage dashboard fails to load with timeout error #1134
+Export to CSV button spins forever on large reports #1136,Technical,Medium,export to csv button spins forever on large reports #1136
+Search filter returns incomplete results when sorting by date #1138,Technical,Medium,search filter returns incomplete results when sorting by date #1138
+Dark mode UI overlaps text on the settings screen #1140,Technical,Medium,dark mode ui overlaps text on the settings screen #1140
+Suspicious login alert from unknown location please secure account #1142,Account,High,suspicious login alert from unknown location please secure account #1142
+Admin access accidentally removed cannot manage workspace users #1144,Account,High,admin access accidentally removed cannot manage workspace users #1144
+How do I change my profile display name and avatar #1146,Account,Low,how do i change my profile display name and avatar #1146
+Please help me update my notification preferences #1148,Account,Low,please help me update my notification preferences #1148
+Can I transfer workspace ownership to another team member #1150,Account,Low,can i transfer workspace ownership to another team member #1150
+Tracking status has not updated for four days on package #1151,Shipping,Medium,tracking status has not updated for four days on package #1151
+Package arrived with damaged outer box checking contents #1153,Shipping,Medium,package arrived with damaged outer box checking contents #1153
+Courier left parcel at wrong gate please confirm delivery #1155,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1155
+Please add dark theme support for the analytics dashboard #1156,Feature Request,Low,please add dark theme support for the analytics dashboard #1156
+Can you add Slack integration for weekly summary reports #1158,Feature Request,Low,can you add slack integration for weekly summary reports #1158
+Requesting bulk export option for archived tickets #1160,Feature Request,Low,requesting bulk export option for archived tickets #1160
+I was charged twice for my monthly subscription on invoice #1161,Billing,High,i was charged twice for my monthly subscription on invoice #1161
+Urgent billing error my card was billed twice for order #1163,Billing,High,urgent billing error my card was billed twice for order #1163
+Payment failed yet money was debited from my account for plan #1165,Billing,High,payment failed yet money was debited from my account for plan #1165
+Where can I download my GST tax invoice for last month #1166,Billing,Low,where can i download my gst tax invoice for last month #1166
+Can you send a copy of my annual subscription receipt #1168,Billing,Low,can you send a copy of my annual subscription receipt #1168
+Requesting itemized invoice PDF for accounting records #1170,Billing,Low,requesting itemized invoice pdf for accounting records #1170
+App crashes immediately on login blocking our entire team #1172,Technical,High,app crashes immediately on login blocking our entire team #1172
+Critical outage dashboard fails to load with timeout error #1174,Technical,High,critical outage dashboard fails to load with timeout error #1174
+Export to CSV button spins forever on large reports #1176,Technical,Medium,export to csv button spins forever on large reports #1176
+Search filter returns incomplete results when sorting by date #1178,Technical,Medium,search filter returns incomplete results when sorting by date #1178
+Dark mode UI overlaps text on the settings screen #1180,Technical,Medium,dark mode ui overlaps text on the settings screen #1180
+Suspicious login alert from unknown location please secure account #1182,Account,High,suspicious login alert from unknown location please secure account #1182
+Admin access accidentally removed cannot manage workspace users #1184,Account,High,admin access accidentally removed cannot manage workspace users #1184
+How do I change my profile display name and avatar #1186,Account,Low,how do i change my profile display name and avatar #1186
+Please help me update my notification preferences #1188,Account,Low,please help me update my notification preferences #1188
+Can I transfer workspace ownership to another team member #1190,Account,Low,can i transfer workspace ownership to another team member #1190
+Tracking status has not updated for four days on package #1191,Shipping,Medium,tracking status has not updated for four days on package #1191
+Package arrived with damaged outer box checking contents #1193,Shipping,Medium,package arrived with damaged outer box checking contents #1193
+Courier left parcel at wrong gate please confirm delivery #1195,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1195
+Please add dark theme support for the analytics dashboard #1196,Feature Request,Low,please add dark theme support for the analytics dashboard #1196
+Can you add Slack integration for weekly summary reports #1198,Feature Request,Low,can you add slack integration for weekly summary reports #1198
+Requesting bulk export option for archived tickets #1200,Feature Request,Low,requesting bulk export option for archived tickets #1200
+I was charged twice for my monthly subscription on invoice #1201,Billing,High,i was charged twice for my monthly subscription on invoice #1201
+Urgent billing error my card was billed twice for order #1203,Billing,High,urgent billing error my card was billed twice for order #1203
+Payment failed yet money was debited from my account for plan #1205,Billing,High,payment failed yet money was debited from my account for plan #1205
+Where can I download my GST tax invoice for last month #1206,Billing,Low,where can i download my gst tax invoice for last month #1206
+Can you send a copy of my annual subscription receipt #1208,Billing,Low,can you send a copy of my annual subscription receipt #1208
+Requesting itemized invoice PDF for accounting records #1210,Billing,Low,requesting itemized invoice pdf for accounting records #1210
+App crashes immediately on login blocking our entire team #1212,Technical,High,app crashes immediately on login blocking our entire team #1212
+Critical outage dashboard fails to load with timeout error #1214,Technical,High,critical outage dashboard fails to load with timeout error #1214
+Export to CSV button spins forever on large reports #1216,Technical,Medium,export to csv button spins forever on large reports #1216
+Search filter returns incomplete results when sorting by date #1218,Technical,Medium,search filter returns incomplete results when sorting by date #1218
+Dark mode UI overlaps text on the settings screen #1220,Technical,Medium,dark mode ui overlaps text on the settings screen #1220
+Suspicious login alert from unknown location please secure account #1222,Account,High,suspicious login alert from unknown location please secure account #1222
+Admin access accidentally removed cannot manage workspace users #1224,Account,High,admin access accidentally removed cannot manage workspace users #1224
+How do I change my profile display name and avatar #1226,Account,Low,how do i change my profile display name and avatar #1226
+Please help me update my notification preferences #1228,Account,Low,please help me update my notification preferences #1228
+Can I transfer workspace ownership to another team member #1230,Account,Low,can i transfer workspace ownership to another team member #1230
+Tracking status has not updated for four days on package #1231,Shipping,Medium,tracking status has not updated for four days on package #1231
+Package arrived with damaged outer box checking contents #1233,Shipping,Medium,package arrived with damaged outer box checking contents #1233
+Courier left parcel at wrong gate please confirm delivery #1235,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1235
+Please add dark theme support for the analytics dashboard #1236,Feature Request,Low,please add dark theme support for the analytics dashboard #1236
+Can you add Slack integration for weekly summary reports #1238,Feature Request,Low,can you add slack integration for weekly summary reports #1238
+Requesting bulk export option for archived tickets #1240,Feature Request,Low,requesting bulk export option for archived tickets #1240
+I was charged twice for my monthly subscription on invoice #1241,Billing,High,i was charged twice for my monthly subscription on invoice #1241
+Urgent billing error my card was billed twice for order #1243,Billing,High,urgent billing error my card was billed twice for order #1243
+Payment failed yet money was debited from my account for plan #1245,Billing,High,payment failed yet money was debited from my account for plan #1245
+Where can I download my GST tax invoice for last month #1246,Billing,Low,where can i download my gst tax invoice for last month #1246
+Can you send a copy of my annual subscription receipt #1248,Billing,Low,can you send a copy of my annual subscription receipt #1248
+Requesting itemized invoice PDF for accounting records #1250,Billing,Low,requesting itemized invoice pdf for accounting records #1250
+App crashes immediately on login blocking our entire team #1252,Technical,High,app crashes immediately on login blocking our entire team #1252
+Critical outage dashboard fails to load with timeout error #1254,Technical,High,critical outage dashboard fails to load with timeout error #1254
+Export to CSV button spins forever on large reports #1256,Technical,Medium,export to csv button spins forever on large reports #1256
+Search filter returns incomplete results when sorting by date #1258,Technical,Medium,search filter returns incomplete results when sorting by date #1258
+Dark mode UI overlaps text on the settings screen #1260,Technical,Medium,dark mode ui overlaps text on the settings screen #1260
+Suspicious login alert from unknown location please secure account #1262,Account,High,suspicious login alert from unknown location please secure account #1262
+Admin access accidentally removed cannot manage workspace users #1264,Account,High,admin access accidentally removed cannot manage workspace users #1264
+How do I change my profile display name and avatar #1266,Account,Low,how do i change my profile display name and avatar #1266
+Please help me update my notification preferences #1268,Account,Low,please help me update my notification preferences #1268
+Can I transfer workspace ownership to another team member #1270,Account,Low,can i transfer workspace ownership to another team member #1270
+Tracking status has not updated for four days on package #1271,Shipping,Medium,tracking status has not updated for four days on package #1271
+Package arrived with damaged outer box checking contents #1273,Shipping,Medium,package arrived with damaged outer box checking contents #1273
+Courier left parcel at wrong gate please confirm delivery #1275,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1275
+Please add dark theme support for the analytics dashboard #1276,Feature Request,Low,please add dark theme support for the analytics dashboard #1276
+Can you add Slack integration for weekly summary reports #1278,Feature Request,Low,can you add slack integration for weekly summary reports #1278
+Requesting bulk export option for archived tickets #1280,Feature Request,Low,requesting bulk export option for archived tickets #1280
+I was charged twice for my monthly subscription on invoice #1281,Billing,High,i was charged twice for my monthly subscription on invoice #1281
+Urgent billing error my card was billed twice for order #1283,Billing,High,urgent billing error my card was billed twice for order #1283
+Payment failed yet money was debited from my account for plan #1285,Billing,High,payment failed yet money was debited from my account for plan #1285
+Where can I download my GST tax invoice for last month #1286,Billing,Low,where can i download my gst tax invoice for last month #1286
+Can you send a copy of my annual subscription receipt #1288,Billing,Low,can you send a copy of my annual subscription receipt #1288
+Requesting itemized invoice PDF for accounting records #1290,Billing,Low,requesting itemized invoice pdf for accounting records #1290
+App crashes immediately on login blocking our entire team #1292,Technical,High,app crashes immediately on login blocking our entire team #1292
+Critical outage dashboard fails to load with timeout error #1294,Technical,High,critical outage dashboard fails to load with timeout error #1294
+Export to CSV button spins forever on large reports #1296,Technical,Medium,export to csv button spins forever on large reports #1296
+Search filter returns incomplete results when sorting by date #1298,Technical,Medium,search filter returns incomplete results when sorting by date #1298
+Dark mode UI overlaps text on the settings screen #1300,Technical,Medium,dark mode ui overlaps text on the settings screen #1300
+Suspicious login alert from unknown location please secure account #1302,Account,High,suspicious login alert from unknown location please secure account #1302
+Admin access accidentally removed cannot manage workspace users #1304,Account,High,admin access accidentally removed cannot manage workspace users #1304
+How do I change my profile display name and avatar #1306,Account,Low,how do i change my profile display name and avatar #1306
+Please help me update my notification preferences #1308,Account,Low,please help me update my notification preferences #1308
+Can I transfer workspace ownership to another team member #1310,Account,Low,can i transfer workspace ownership to another team member #1310
+Tracking status has not updated for four days on package #1311,Shipping,Medium,tracking status has not updated for four days on package #1311
+Package arrived with damaged outer box checking contents #1313,Shipping,Medium,package arrived with damaged outer box checking contents #1313
+Courier left parcel at wrong gate please confirm delivery #1315,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1315
+Please add dark theme support for the analytics dashboard #1316,Feature Request,Low,please add dark theme support for the analytics dashboard #1316
+Can you add Slack integration for weekly summary reports #1318,Feature Request,Low,can you add slack integration for weekly summary reports #1318
+Requesting bulk export option for archived tickets #1320,Feature Request,Low,requesting bulk export option for archived tickets #1320
+I was charged twice for my monthly subscription on invoice #1321,Billing,High,i was charged twice for my monthly subscription on invoice #1321
+Urgent billing error my card was billed twice for order #1323,Billing,High,urgent billing error my card was billed twice for order #1323
+Payment failed yet money was debited from my account for plan #1325,Billing,High,payment failed yet money was debited from my account for plan #1325
+Where can I download my GST tax invoice for last month #1326,Billing,Low,where can i download my gst tax invoice for last month #1326
+Can you send a copy of my annual subscription receipt #1328,Billing,Low,can you send a copy of my annual subscription receipt #1328
+Requesting itemized invoice PDF for accounting records #1330,Billing,Low,requesting itemized invoice pdf for accounting records #1330
+App crashes immediately on login blocking our entire team #1332,Technical,High,app crashes immediately on login blocking our entire team #1332
+Critical outage dashboard fails to load with timeout error #1334,Technical,High,critical outage dashboard fails to load with timeout error #1334
+Export to CSV button spins forever on large reports #1336,Technical,Medium,export to csv button spins forever on large reports #1336
+Search filter returns incomplete results when sorting by date #1338,Technical,Medium,search filter returns incomplete results when sorting by date #1338
+Dark mode UI overlaps text on the settings screen #1340,Technical,Medium,dark mode ui overlaps text on the settings screen #1340
+Suspicious login alert from unknown location please secure account #1342,Account,High,suspicious login alert from unknown location please secure account #1342
+Admin access accidentally removed cannot manage workspace users #1344,Account,High,admin access accidentally removed cannot manage workspace users #1344
+How do I change my profile display name and avatar #1346,Account,Low,how do i change my profile display name and avatar #1346
+Please help me update my notification preferences #1348,Account,Low,please help me update my notification preferences #1348
+Can I transfer workspace ownership to another team member #1350,Account,Low,can i transfer workspace ownership to another team member #1350
+Tracking status has not updated for four days on package #1351,Shipping,Medium,tracking status has not updated for four days on package #1351
+Package arrived with damaged outer box checking contents #1353,Shipping,Medium,package arrived with damaged outer box checking contents #1353
+Courier left parcel at wrong gate please confirm delivery #1355,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1355
+Please add dark theme support for the analytics dashboard #1356,Feature Request,Low,please add dark theme support for the analytics dashboard #1356
+Can you add Slack integration for weekly summary reports #1358,Feature Request,Low,can you add slack integration for weekly summary reports #1358
+Requesting bulk export option for archived tickets #1360,Feature Request,Low,requesting bulk export option for archived tickets #1360
+I was charged twice for my monthly subscription on invoice #1361,Billing,High,i was charged twice for my monthly subscription on invoice #1361
+Urgent billing error my card was billed twice for order #1363,Billing,High,urgent billing error my card was billed twice for order #1363
+Payment failed yet money was debited from my account for plan #1365,Billing,High,payment failed yet money was debited from my account for plan #1365
+Where can I download my GST tax invoice for last month #1366,Billing,Low,where can i download my gst tax invoice for last month #1366
+Can you send a copy of my annual subscription receipt #1368,Billing,Low,can you send a copy of my annual subscription receipt #1368
+Requesting itemized invoice PDF for accounting records #1370,Billing,Low,requesting itemized invoice pdf for accounting records #1370
+App crashes immediately on login blocking our entire team #1372,Technical,High,app crashes immediately on login blocking our entire team #1372
+Critical outage dashboard fails to load with timeout error #1374,Technical,High,critical outage dashboard fails to load with timeout error #1374
+Export to CSV button spins forever on large reports #1376,Technical,Medium,export to csv button spins forever on large reports #1376
+Search filter returns incomplete results when sorting by date #1378,Technical,Medium,search filter returns incomplete results when sorting by date #1378
+Dark mode UI overlaps text on the settings screen #1380,Technical,Medium,dark mode ui overlaps text on the settings screen #1380
+Suspicious login alert from unknown location please secure account #1382,Account,High,suspicious login alert from unknown location please secure account #1382
+Admin access accidentally removed cannot manage workspace users #1384,Account,High,admin access accidentally removed cannot manage workspace users #1384
+How do I change my profile display name and avatar #1386,Account,Low,how do i change my profile display name and avatar #1386
+Please help me update my notification preferences #1388,Account,Low,please help me update my notification preferences #1388
+Can I transfer workspace ownership to another team member #1390,Account,Low,can i transfer workspace ownership to another team member #1390
+Tracking status has not updated for four days on package #1391,Shipping,Medium,tracking status has not updated for four days on package #1391
+Package arrived with damaged outer box checking contents #1393,Shipping,Medium,package arrived with damaged outer box checking contents #1393
+Courier left parcel at wrong gate please confirm delivery #1395,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1395
+Please add dark theme support for the analytics dashboard #1396,Feature Request,Low,please add dark theme support for the analytics dashboard #1396
+Can you add Slack integration for weekly summary reports #1398,Feature Request,Low,can you add slack integration for weekly summary reports #1398
+Requesting bulk export option for archived tickets #1400,Feature Request,Low,requesting bulk export option for archived tickets #1400
+I was charged twice for my monthly subscription on invoice #1401,Billing,High,i was charged twice for my monthly subscription on invoice #1401
+Urgent billing error my card was billed twice for order #1403,Billing,High,urgent billing error my card was billed twice for order #1403
+Payment failed yet money was debited from my account for plan #1405,Billing,High,payment failed yet money was debited from my account for plan #1405
+Where can I download my GST tax invoice for last month #1406,Billing,Low,where can i download my gst tax invoice for last month #1406
+Can you send a copy of my annual subscription receipt #1408,Billing,Low,can you send a copy of my annual subscription receipt #1408
+Requesting itemized invoice PDF for accounting records #1410,Billing,Low,requesting itemized invoice pdf for accounting records #1410
+App crashes immediately on login blocking our entire team #1412,Technical,High,app crashes immediately on login blocking our entire team #1412
+Critical outage dashboard fails to load with timeout error #1414,Technical,High,critical outage dashboard fails to load with timeout error #1414
+Export to CSV button spins forever on large reports #1416,Technical,Medium,export to csv button spins forever on large reports #1416
+Search filter returns incomplete results when sorting by date #1418,Technical,Medium,search filter returns incomplete results when sorting by date #1418
+Dark mode UI overlaps text on the settings screen #1420,Technical,Medium,dark mode ui overlaps text on the settings screen #1420
+Suspicious login alert from unknown location please secure account #1422,Account,High,suspicious login alert from unknown location please secure account #1422
+Admin access accidentally removed cannot manage workspace users #1424,Account,High,admin access accidentally removed cannot manage workspace users #1424
+How do I change my profile display name and avatar #1426,Account,Low,how do i change my profile display name and avatar #1426
+Please help me update my notification preferences #1428,Account,Low,please help me update my notification preferences #1428
+Can I transfer workspace ownership to another team member #1430,Account,Low,can i transfer workspace ownership to another team member #1430
+Tracking status has not updated for four days on package #1431,Shipping,Medium,tracking status has not updated for four days on package #1431
+Package arrived with damaged outer box checking contents #1433,Shipping,Medium,package arrived with damaged outer box checking contents #1433
+Courier left parcel at wrong gate please confirm delivery #1435,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1435
+Please add dark theme support for the analytics dashboard #1436,Feature Request,Low,please add dark theme support for the analytics dashboard #1436
+Can you add Slack integration for weekly summary reports #1438,Feature Request,Low,can you add slack integration for weekly summary reports #1438
+Requesting bulk export option for archived tickets #1440,Feature Request,Low,requesting bulk export option for archived tickets #1440
+I was charged twice for my monthly subscription on invoice #1441,Billing,High,i was charged twice for my monthly subscription on invoice #1441
+Urgent billing error my card was billed twice for order #1443,Billing,High,urgent billing error my card was billed twice for order #1443
+Payment failed yet money was debited from my account for plan #1445,Billing,High,payment failed yet money was debited from my account for plan #1445
+Where can I download my GST tax invoice for last month #1446,Billing,Low,where can i download my gst tax invoice for last month #1446
+Can you send a copy of my annual subscription receipt #1448,Billing,Low,can you send a copy of my annual subscription receipt #1448
+Requesting itemized invoice PDF for accounting records #1450,Billing,Low,requesting itemized invoice pdf for accounting records #1450
+App crashes immediately on login blocking our entire team #1452,Technical,High,app crashes immediately on login blocking our entire team #1452
+Critical outage dashboard fails to load with timeout error #1454,Technical,High,critical outage dashboard fails to load with timeout error #1454
+Export to CSV button spins forever on large reports #1456,Technical,Medium,export to csv button spins forever on large reports #1456
+Search filter returns incomplete results when sorting by date #1458,Technical,Medium,search filter returns incomplete results when sorting by date #1458
+Dark mode UI overlaps text on the settings screen #1460,Technical,Medium,dark mode ui overlaps text on the settings screen #1460
+Suspicious login alert from unknown location please secure account #1462,Account,High,suspicious login alert from unknown location please secure account #1462
+Admin access accidentally removed cannot manage workspace users #1464,Account,High,admin access accidentally removed cannot manage workspace users #1464
+How do I change my profile display name and avatar #1466,Account,Low,how do i change my profile display name and avatar #1466
+Please help me update my notification preferences #1468,Account,Low,please help me update my notification preferences #1468
+Can I transfer workspace ownership to another team member #1470,Account,Low,can i transfer workspace ownership to another team member #1470
+Tracking status has not updated for four days on package #1471,Shipping,Medium,tracking status has not updated for four days on package #1471
+Package arrived with damaged outer box checking contents #1473,Shipping,Medium,package arrived with damaged outer box checking contents #1473
+Courier left parcel at wrong gate please confirm delivery #1475,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1475
+Please add dark theme support for the analytics dashboard #1476,Feature Request,Low,please add dark theme support for the analytics dashboard #1476
+Can you add Slack integration for weekly summary reports #1478,Feature Request,Low,can you add slack integration for weekly summary reports #1478
+Requesting bulk export option for archived tickets #1480,Feature Request,Low,requesting bulk export option for archived tickets #1480
+I was charged twice for my monthly subscription on invoice #1481,Billing,High,i was charged twice for my monthly subscription on invoice #1481
+Urgent billing error my card was billed twice for order #1483,Billing,High,urgent billing error my card was billed twice for order #1483
+Payment failed yet money was debited from my account for plan #1485,Billing,High,payment failed yet money was debited from my account for plan #1485
+Where can I download my GST tax invoice for last month #1486,Billing,Low,where can i download my gst tax invoice for last month #1486
+Can you send a copy of my annual subscription receipt #1488,Billing,Low,can you send a copy of my annual subscription receipt #1488
+Requesting itemized invoice PDF for accounting records #1490,Billing,Low,requesting itemized invoice pdf for accounting records #1490
+App crashes immediately on login blocking our entire team #1492,Technical,High,app crashes immediately on login blocking our entire team #1492
+Critical outage dashboard fails to load with timeout error #1494,Technical,High,critical outage dashboard fails to load with timeout error #1494
+Export to CSV button spins forever on large reports #1496,Technical,Medium,export to csv button spins forever on large reports #1496
+Search filter returns incomplete results when sorting by date #1498,Technical,Medium,search filter returns incomplete results when sorting by date #1498
+Dark mode UI overlaps text on the settings screen #1500,Technical,Medium,dark mode ui overlaps text on the settings screen #1500
+Suspicious login alert from unknown location please secure account #1502,Account,High,suspicious login alert from unknown location please secure account #1502
+Admin access accidentally removed cannot manage workspace users #1504,Account,High,admin access accidentally removed cannot manage workspace users #1504
+How do I change my profile display name and avatar #1506,Account,Low,how do i change my profile display name and avatar #1506
+Please help me update my notification preferences #1508,Account,Low,please help me update my notification preferences #1508
+Can I transfer workspace ownership to another team member #1510,Account,Low,can i transfer workspace ownership to another team member #1510
+Tracking status has not updated for four days on package #1511,Shipping,Medium,tracking status has not updated for four days on package #1511
+Package arrived with damaged outer box checking contents #1513,Shipping,Medium,package arrived with damaged outer box checking contents #1513
+Courier left parcel at wrong gate please confirm delivery #1515,Shipping,Medium,courier left parcel at wrong gate please confirm delivery #1515
+Please add dark theme support for the analytics dashboard #1516,Feature Request,Low,please add dark theme support for the analytics dashboard #1516
+Can you add Slack integration for weekly summary reports #1518,Feature Request,Low,can you add slack integration for weekly summary reports #1518
+Requesting bulk export option for archived tickets #1520,Feature Request,Low,requesting bulk export option for archived tickets #1520
+Cannot access invoice page because login keeps timing out #1521,Billing,High,cannot access invoice page because login keeps timing out #1521
+Payment failed after changing account owner email address #1522,Account,High,payment failed after changing account owner email address #1522
+Billing PDF download button throws 404 page not found #1523,Technical,Medium,billing pdf download button throws 404 page not found #1523
+Can you add automatic GST invoice email delivery option #1524,Feature Request,Low,can you add automatic gst invoice email delivery option #1524
+Hardware token parcel delayed so two factor login is blocked #1525,Shipping,Medium,hardware token parcel delayed so two factor login is blocked #1525
+Cannot access invoice page because login keeps timing out #1526,Billing,High,cannot access invoice page because login keeps timing out #1526
+Payment failed after changing account owner email address #1527,Account,High,payment failed after changing account owner email address #1527
+Billing PDF download button throws 404 page not found #1528,Technical,Medium,billing pdf download button throws 404 page not found #1528
+Can you add automatic GST invoice email delivery option #1529,Feature Request,Low,can you add automatic gst invoice email delivery option #1529
+Hardware token parcel delayed so two factor login is blocked #1530,Shipping,Medium,hardware token parcel delayed so two factor login is blocked #1530
+Cannot access invoice page because login keeps timing out #1531,Billing,High,cannot access invoice page because login keeps timing out #1531
+Payment failed after changing account owner email address #1532,Account,High,payment failed after changing account owner email address #1532
+Billing PDF download button throws 404 page not found #1533,Technical,Medium,billing pdf download button throws 404 page not found #1533
+Can you add automatic GST invoice email delivery option #1534,Feature Request,Low,can you add automatic gst invoice email delivery option #1534
+Hardware token parcel delayed so two factor login is blocked #1535,Shipping,Medium,hardware token parcel delayed so two factor login is blocked #1535
+Cannot access invoice page because login keeps timing out #1536,Billing,High,cannot access invoice page because login keeps timing out #1536
+Payment failed after changing account owner email address #1537,Account,High,payment failed after changing account owner email address #1537
+Billing PDF download button throws 404 page not found #1538,Technical,Medium,billing pdf download button throws 404 page not found #1538
+Can you add automatic GST invoice email delivery option #1539,Feature Request,Low,can you add automatic gst invoice email delivery option #1539
+Hardware token parcel delayed so two factor login is blocked #1540,Shipping,Medium,hardware token parcel delayed so two factor login is blocked #1540
